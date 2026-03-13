@@ -46,3 +46,7 @@ Open `http://localhost:8080` in your web browser.
 
 ## Deployment
 For permanent hosting (such as GitHub Pages or Vercel), simply generate the package using `pygbag --build .` and deploy the entire contents of the `build/web` directory as static files.
+
+## Examples
+
+- [Vibe-Tetris-Pygame-Web](https://github.com/eniompw/Vibe-Tetris-Pygame-Web) - An example of a game using this template.
